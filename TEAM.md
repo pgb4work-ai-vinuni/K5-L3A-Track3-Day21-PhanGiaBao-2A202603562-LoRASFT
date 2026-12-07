@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: PhanGiaBao (bài cá nhân, nhóm 1 người) · Lớp: L3A · Repo: K5-L3A-Track3-Day21-PhanGiaBao-2A202603562-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Phan Gia Bảo | 2A202603562 | Làm toàn bộ bài (cá nhân) | rồi  |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## PhanGiaBao-2A202603562
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1 / CP2 / CP3 / CP4
+- Đã làm gì: Làm một mình toàn bộ bài trên Colab T4, đi theo đường LogiX: mask audit, train LoRA live (adapter n21-lora), so sánh base với adapted trên cùng dev task IDs kèm regression SQL, rồi export GGUF và chạy lại trên dev. Viết nhận xét mask audit và REPORT.
+- Đóng góp: 100%
